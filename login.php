@@ -1,3 +1,17 @@
+<?php
+
+$conn = mysqli_connect("127.0.0.1", "melvin", "engerydrinks.se", "webbshop");
+
+if ($_SERVER["REQUEST_METHOD"] == "POST") {
+    $email = $_POST["email"];
+    $password = $_POST["password"];
+
+    $query = "INSERT INTO users (email, password) VALUES ('$email', '$password')";
+    $conn->query($query);
+}
+
+?>
+
 <div id="loginContainer">
     <form method="post">
         <input type="email" name="email" id="emailInput" placeholder="Email">
