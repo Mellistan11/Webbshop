@@ -9,6 +9,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
     $query = "SELECT * FROM users WHERE username = '$username' AND password = '$password'";
     $conn->query($query);
+}
 
 ?>
 
