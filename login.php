@@ -6,8 +6,8 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $email = $_POST["email"];
     $password = $_POST["password"];
 
-    $query = "INSERT INTO users (email, password) VALUES ('$email', '$password')";
-    $conn->query($query);
+    $result = "INSERT INTO users (email, password) VALUES ('$email', '$password')";
+    $conn->query($result);
 
     if ($result->num_rows > 0) {
         header("Location: index.php");
