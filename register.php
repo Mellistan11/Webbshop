@@ -10,15 +10,6 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $query = "SELECT * FROM users WHERE username = '$username' AND password = '$password'";
     $conn->query($query);
 
-    if ($result->num_rows > 0) {
-        header("Location: index.php");
-    }
-    else 
-    {
-        $error = "Wrong username or password.";
-    }
-}
-
 ?>
 
 <div id="registerContainer">

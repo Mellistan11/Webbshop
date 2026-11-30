@@ -8,6 +8,14 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
     $query = "INSERT INTO users (email, password) VALUES ('$email', '$password')";
     $conn->query($query);
+
+    if ($result->num_rows > 0) {
+        header("Location: index.php");
+    }
+    else 
+    {
+        $error = "Wrong username or password.";
+    }
 }
 
 ?>
