@@ -22,6 +22,7 @@ session_start();
         <?php
             $page = $_GET['page'] ?? 'home';
             // if($page == "home") include "index.php";
+            echo "Welcome ". $_SESSION["username"];
             if($page == "login") include "login.php";
             if($page == "register") include "register.php";
         ?>

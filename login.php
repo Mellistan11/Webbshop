@@ -8,13 +8,13 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $email = $_POST["email"];
     $password = $_POST["password"];
 
-    $query = "SELECT * FROM users WHERE email = '$email' AND password = '$password'";
+    $query = "SELECT username, FROM users WHERE email = '$email' AND password = '$password'";
     $results = $conn->query($query);
 
     if ($results->num_rows > 0) {
         $data = $results->fetch_assoc();
-        $_SESSION['logged_in'] = true;
-        $_SESSION['username'] = $username;
+        $_SESSION["logged_in"] = true;
+        $_SESSION["username"] = $data["username"];
         
         header("Location: index.php");
         exit();
