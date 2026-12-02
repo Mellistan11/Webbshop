@@ -21,9 +21,8 @@ session_start();
         <?php include "sidebar.php"; ?>
         <?php
             $page = $_GET['page'] ?? 'home';
-            // if($page == "home") include "index.php";
             if(isset($_SESSION["logged_in"]) && $_SESSION["logged_in"]) {
-                echo "Welcome ". $_SESSION["username"];
+                echo "Welcome ".$_SESSION["username"];
             }
             if($page == "login") include "login.php";
             if($page == "register") include "register.php";
