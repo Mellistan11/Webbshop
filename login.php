@@ -6,17 +6,18 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $email = $_POST["email"];
     $password = $_POST["password"];
 
-    $result = "INSERT INTO users (email, password) VALUES ('$email', '$password')";
+    $result = $conn->query("SELECT * FROM users WHERE username = '$username' AND password = '$password'");
     $conn->query($result);
 
     if ($result->num_rows > 0) {
+        $_SESSION["username"] = $username;
         header("Location: index.php");
-    }
+        exit();
+    } 
     else 
     {
-        $error = "Wrong username or password.";
+        echo "Wrong username or password";
     }
-}
 
 ?>
 
