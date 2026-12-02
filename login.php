@@ -8,7 +8,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $email = $_POST["email"];
     $password = $_POST["password"];
 
-    $query = "SELECT username, FROM users WHERE email = '$email' AND password = '$password'";
+    $query = "SELECT username FROM users WHERE email = '$email' AND password = '$password'";
     $results = $conn->query($query);
 
     if ($results->num_rows > 0) {
@@ -17,7 +17,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         $_SESSION["username"] = $data["username"];
         
         header("Location: index.php");
-        exit();
+        exit;
     } 
     else 
     {
