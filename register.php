@@ -9,7 +9,10 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $username = $_POST["username"];
     $password = $_POST["password"];
 
-    $query = "INSERT INTO users (username, password) VALUES ('$username', '$password')";
+    $admin = 0;
+    if (isset($_POST["is_admin"]) && $_POST["is_admin"] == true) $admin = 1;
+
+    $query = "INSERT INTO users (email, username, password, admin) VALUES ('$email', '$username', '$password', '$admin')";
     $conn->query($query);
 }
 
@@ -20,6 +23,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         <input type="email" name="email" id="emailInput" placeholder="Email">
         <input type="text" name="username" id="usernameInput" placeholder="Username">
         <input type="password" name="password" id="PasswordInput" placeholder="Password">
+        <input type="checkbox" name="is_admin" value="true">
         <button type="submit">submit</button>
     </form>
     <a href="?page=login">logga in här</a>
