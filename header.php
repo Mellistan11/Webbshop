@@ -25,13 +25,11 @@
         </a>
         <a class="headerButton">About Us</a>
     </div>
-    
-    <div class="headerButtonContainer">
-        <a class="iconButton">
-            <img src="Images/LogIn.png" alt="Login icon">
-        </a>
-        <a class="headerButton" href="?page=login">Login</a>
-    </div>
+
+    <?php 
+        if($page == "admin") include "adminButton.php"; 
+        else include "loginButton.php"; 
+    ?>
 
     <div class="headerButtonContainer">
         <a class="iconButton">

@@ -18,8 +18,9 @@ session_start();
 
     <?php include "header.php"; ?>
     <div id="container">
-        <?php include "sidebar.php"; ?>
-        <?php
+        <?php 
+            include "sidebar.php";
+            
             $page = $_GET['page'] ?? 'home';
             if(isset($_SESSION["logged_in"]) && $_SESSION["logged_in"]) {
                 echo "Welcome ".$_SESSION["username"];
