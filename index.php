@@ -24,7 +24,7 @@ session_start();
             $page = $_GET['page'] ?? 'home';
             if(isset($_SESSION["logged_in"]) && $_SESSION["logged_in"]) {
                 echo "Welcome ".$_SESSION["username"];
-            }
+            } else echo "Welcome! please login";
             if($page == "login") include "login.php";
             if($page == "register") include "register.php";
         ?>

@@ -27,8 +27,10 @@
     </div>
 
     <?php 
-        if($page == "admin") include "adminButton.php"; 
-        else include "loginButton.php"; 
+        if($page == "admin") {
+            include "adminButton.php"; 
+            else include "loginButton.php"; 
+        }
     ?>
 
     <div class="headerButtonContainer">
