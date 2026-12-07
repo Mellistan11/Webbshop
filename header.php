@@ -33,14 +33,14 @@
                             <img src="Images/LogIn.png" alt="Login icon">
                         </a>
                         <a class="headerButton" href="?page=login">Login</a>
-                    </div>'
-
-                echo    '<div class="headerButtonContainer">
-                <a class="iconButton" href="?page=admin"s>
-                    <img src="Images/Admin.png" alt="Admin icon">
-                </a>
-                <a class="headerButton" href="?page=admin">Admin</a>
-            </div>'
+                    </div>';
+        } else {
+            echo    '<div class="headerButtonContainer">
+                        <a class="iconButton" href="?page=admin"s>
+                            <img src="Images/Admin.png" alt="Admin icon">
+                        </a>
+                        <a class="headerButton" href="?page=admin">Admin</a>
+                    </div>';
         }
     ?>
 
