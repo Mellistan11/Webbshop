@@ -23,7 +23,10 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         <input type="email" name="email" id="emailInput" placeholder="Email">
         <input type="text" name="username" id="usernameInput" placeholder="Username">
         <input type="password" name="password" id="PasswordInput" placeholder="Password">
-        <input type="checkbox" name="is_admin" value="true">
+        <div>
+            <span>Admin Access</span>
+            <input type="checkbox" name="is_admin" value="true">
+        </div>
         <button type="submit">submit</button>
     </form>
     <a href="?page=login">logga in här</a>
