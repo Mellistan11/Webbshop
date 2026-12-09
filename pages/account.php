@@ -1,0 +1,1 @@
+<a href="?page=logout">Log out</a>
