@@ -16,6 +16,8 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         $_SESSION["logged_in"] = true;
         $_SESSION["username"] = $data["username"];
 
+        $_SESSION["is_admin"] = false;
+
         if (isset($data["admin"]) && $data["admin"] == 1) $_SESSION["is_admin"] = true;
         
         echo $_SESSION["is_admin"];
