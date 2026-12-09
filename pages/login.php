@@ -33,7 +33,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     <form method="post">
         <input type="email" name="email" id="emailInput" placeholder="Email">
         <input type="password" name="password" id="PasswordInput" placeholder="Password">
-        <button type="submit">submit</button>
+        <button type="submit">Submit</button>
     </form>
-    <a href="?page=register">regristera här</a>
+    <a href="?page=register">Don't have an account? Register here</a>
 </div>

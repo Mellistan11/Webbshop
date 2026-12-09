@@ -27,7 +27,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             <span>Admin Access</span>
             <input type="checkbox" name="is_admin" value="true">
         </div>
-        <button type="submit">submit</button>
+        <button type="submit">Submit</button>
     </form>
-    <a href="?page=login">logga in här</a>
+    <a href="?page=login">Already have an account? Log in here</a>
 </div>

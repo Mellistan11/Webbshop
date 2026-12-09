@@ -32,6 +32,7 @@ session_start();
             if($page == "register") include "register.php";
             if($page == "admin") include "admin.php";
             if($page == "account") include "account.php";
+            if($page == "logout") include "logout.php";
         ?>
     </div>
 </body>
