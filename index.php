@@ -28,11 +28,11 @@ session_start();
                 } else echo "Welcome! please login";
             }
             
-            if($page == "login") include "login.php";
-            if($page == "register") include "register.php";
-            if($page == "admin") include "admin.php";
-            if($page == "account") include "account.php";
-            if($page == "logout") include "logout.php";
+            if($page == "login") include "pages/login.php";
+            if($page == "register") include "pages/register.php";
+            if($page == "admin") include "pages/admin.php";
+            if($page == "account") include "pages/account.php";
+            if($page == "logout") include "pages/logout.php";
         ?>
     </div>
 </body>
