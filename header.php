@@ -27,7 +27,7 @@
     </div>
 
     <?php 
-        if($_SESSION["is_admin"] = true && $_SESSION["logged_in"] = true) 
+        if($_SESSION["is_admin"] == true && $_SESSION["logged_in"] == true) 
         {
             echo    '<div class="headerButtonContainer">
                         <a class="iconButton" href="?page=admin">
@@ -36,7 +36,7 @@
                         <a class="headerButton" href="?page=admin">Admin</a>
                     </div>';
         } 
-        elseif ($_SESSION["logged_in"] = true)
+        elseif ($_SESSION["logged_in"] == true)
         { 
             echo        '<div class="headerButtonContainer">
                         <a class="iconButton" href="?page=account">
