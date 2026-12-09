@@ -15,6 +15,8 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         $data = $results->fetch_assoc();
         $_SESSION["logged_in"] = true;
         $_SESSION["username"] = $data["username"];
+
+        if (isset($data["admin"]) && $data["admin"] == 1) $_SESSION["is_admin"] = true;
         
         header("Location: index.php");
         exit;

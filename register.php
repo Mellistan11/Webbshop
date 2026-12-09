@@ -10,7 +10,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $password = $_POST["password"];
 
     $admin = 0;
-    if (isset($_POST["is_admin"]) && $_POST["is_admin"] == true) $admin = 1;
+    if (isset($_POST["is_admin"]) && $_POST["is_admin"] == 1) $admin = 1;
 
     $query = "INSERT INTO users (email, username, password, admin) VALUES ('$email', '$username', '$password', '$admin')";
     $conn->query($query);
