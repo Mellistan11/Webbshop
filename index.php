@@ -20,7 +20,7 @@ session_start();
     <div id="container">
         <?php 
             include "sidebar.php";
-            echo $_SESSION["is_admin"];
+            echo "bla bla bla";
             $page = $_GET['page'] ?? 'home';
             if($page === 'home') {
                 if(isset($_SESSION["logged_in"]) && $_SESSION["logged_in"] = true) {
