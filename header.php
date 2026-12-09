@@ -26,26 +26,28 @@
         <a class="headerButton" href="?page=about-us">About Us</a>
     </div>
 
-    <?php 
-        if($_SESSION["is_admin"] == true && $_SESSION["logged_in"] == true) 
-        {
-            echo    '<div class="headerButtonContainer">
-                        <a class="iconButton" href="?page=admin">
-                            <img src="Images/Admin.png" alt="Admin icon">
-                        </a>
-                        <a class="headerButton" href="?page=admin">Admin</a>
-                    </div>';
-        } 
-        elseif ($_SESSION["logged_in"] == true)
-        { 
-            echo        '<div class="headerButtonContainer">
-                        <a class="iconButton" href="?page=account">
-                            <img src="Images/Account.png" alt="Login icon">
-                        </a>
-                        <a class="headerButton" href="?page=account">Account</a>
-                    </div>';
-        }
-        else 
+    <?php
+
+        if($_SESSION["logged_in"] == true) {
+            if($_SESSION["is_admin"] == true) 
+            {
+                echo    '<div class="headerButtonContainer">
+                            <a class="iconButton" href="?page=admin">
+                                <img src="Images/Admin.png" alt="Admin icon">
+                            </a>
+                            <a class="headerButton" href="?page=admin">Admin</a>
+                        </div>';
+            } 
+            else
+            { 
+                echo        '<div class="headerButtonContainer">
+                            <a class="iconButton" href="?page=account">
+                                <img src="Images/Account.png" alt="Login icon">
+                            </a>
+                            <a class="headerButton" href="?page=account">Account</a>
+                        </div>';
+            }
+        } else 
         {
             echo    '<div class="headerButtonContainer">
                         <a class="iconButton" href="?page=login">
