@@ -8,7 +8,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $email = $_POST["email"];
     $password = $_POST["password"];
 
-    $query = "SELECT username FROM users WHERE email = '$email' AND password = '$password'";
+    $query = "SELECT username, admin FROM users WHERE email = '$email' AND password = '$password'";
     $results = $conn->query($query);
 
     if ($results->num_rows > 0) {
