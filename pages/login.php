@@ -20,7 +20,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
         if (isset($data["admin"]) && $data["admin"] == 1) $_SESSION["is_admin"] = true;
         
-        echo $_SESSION["is_admin"];
+        
         header("Location: /");
         exit;
     } 
