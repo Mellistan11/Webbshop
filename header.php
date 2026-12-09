@@ -27,14 +27,26 @@
     </div>
 
     <?php 
-        if($page == "admin") {
+        if($_SESSION["is_admin"] = true && $_SESSION["logged_in"] = true) 
+        {
             echo    '<div class="headerButtonContainer">
                         <a class="iconButton" href="?page=admin">
                             <img src="Images/Admin.png" alt="Admin icon">
                         </a>
                         <a class="headerButton" href="?page=admin">Admin</a>
                     </div>';
-        } else {
+        } 
+        elseif ($_SESSION["logged_in"] = true)
+        { 
+            echo        '<div class="headerButtonContainer">
+                        <a class="iconButton" href="?page=account">
+                            <img src="Images/Account.png" alt="Login icon">
+                        </a>
+                        <a class="headerButton" href="?page=account">Account</a>
+                    </div>';
+        }
+        else 
+        {
             echo    '<div class="headerButtonContainer">
                         <a class="iconButton" href="?page=login">
                             <img src="Images/LogIn.png" alt="Login icon">
