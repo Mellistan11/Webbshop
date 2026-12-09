@@ -28,9 +28,10 @@ session_start();
                 } else echo "Welcome! please login";
             }
             
-
             if($page == "login") include "login.php";
             if($page == "register") include "register.php";
+            if($page == "admin") include "admin.php";
+            if($page == "account") include "account.php";
         ?>
     </div>
 </body>
