@@ -333,6 +333,15 @@ a {
 }
 /* #endregion */
 
-/* #region login /*
+/* #region content */
+
+#content {
+    padding: 20px;
+}
+
+#content p {
+    margin-top: 0;
+}
+
 
 /* #endregion */

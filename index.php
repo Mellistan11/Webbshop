@@ -19,23 +19,24 @@ session_start();
 
     <?php include "header.php"; ?>
     <div id="container">
-        <?php 
-            include "sidebar.php";
-            
-            $page = $_GET['page'] ?? 'home';
-            if($page === 'home') {
-                if(isset($_SESSION["logged_in"]) && $_SESSION["logged_in"] == true) {
-                    echo "<p>Welcome " . htmlspecialchars($_SESSION["username"]) . "</p>";
-                    echo '<a href="?page=logout">Log out</a>';
-                } else echo "Welcome! please login";
-            }
-            
-            if($page == "login") include "pages/login.php";
-            if($page == "register") include "pages/register.php";
-            if($page == "admin") include "pages/admin.php";
-            if($page == "account") include "pages/account.php";
-            if($page == "logout") include "logout.php";
-        ?>
+        <?php include "sidebar.php"; ?>
+            <div id="content">
+                <?php 
+                    $page = $_GET['page'] ?? 'home';
+                    if($page === 'home') {
+                        if(isset($_SESSION["logged_in"]) && $_SESSION["logged_in"] == true) {
+                            echo "<p>Welcome " . htmlspecialchars($_SESSION["username"]) . "</p>";
+                            echo '<a href="?page=logout">Log out</a>';
+                        } else echo "Welcome! please login";
+                    }
+                    
+                    if($page == "login") include "pages/login.php";
+                    if($page == "register") include "pages/register.php";
+                    if($page == "admin") include "pages/admin.php";
+                    if($page == "account") include "pages/account.php";
+                    if($page == "logout") include "logout.php";
+                ?>
+        </div>
     </div>
 </body>
 </html>
