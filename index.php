@@ -1,5 +1,6 @@
 <?php
 
+ob_start();
 session_start();
 
 ?>
@@ -23,7 +24,7 @@ session_start();
             
             $page = $_GET['page'] ?? 'home';
             if($page === 'home') {
-                if(isset($_SESSION["logged_in"]) && $_SESSION["logged_in"] = true) {
+                if(isset($_SESSION["logged_in"]) && $_SESSION["logged_in"] == true) {
                     echo "Welcome ".$_SESSION["username"];
                 } else echo "Welcome! please login";
             }
