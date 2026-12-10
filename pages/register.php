@@ -16,16 +16,14 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
 ?>
 
-<div id="registerContainer">
-    <form method="POST">
-        <input type="email" name="email" id="emailInput" placeholder="Email">
-        <input type="text" name="username" id="usernameInput" placeholder="Username">
-        <input type="password" name="password" id="PasswordInput" placeholder="Password">
-        <div>
-            <span>Admin Access</span>
-            <input type="checkbox" name="is_admin" value="true">
-        </div>
-        <button type="submit">Submit</button>
-    </form>
-    <a href="?page=login">Already have an account? Log in here</a>
-</div>
+<form method="POST">
+    <input type="email" name="email" id="emailInput" placeholder="Email">
+    <input type="text" name="username" id="usernameInput" placeholder="Username">
+    <input type="password" name="password" id="PasswordInput" placeholder="Password">
+    <div>
+        <span>Admin Access</span>
+        <input type="checkbox" name="is_admin" value="true">
+    </div>
+    <button type="submit">Submit</button>
+</form>
+<a href="?page=login">Already have an account? Log in here</a>
