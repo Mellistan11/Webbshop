@@ -26,6 +26,7 @@ session_start();
             if($page === 'home') {
                 if(isset($_SESSION["logged_in"]) && $_SESSION["logged_in"] == true) {
                     echo "Welcome ".$_SESSION["username"];
+                    echo '<a href="?page=logout">Log out</a>';
                 } else echo "Welcome! please login";
             }
             
