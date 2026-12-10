@@ -28,18 +28,17 @@ session_start();
                         echo "<p>Welcome " . htmlspecialchars($_SESSION["username"]) . "</p>";
                         echo '<a href="?page=logout">Log out</a>';
                     } else echo "Welcome! please login";
-                }
-                
-                if($page == "login") include "pages/login.php";
-                if($page == "register") include "pages/register.php";
-                if($page == "admin" && $_SESSION["is_admin"] == true) {
-                    include "pages/admin.php";
+                } 
+                elseif($page == "login") include "pages/login.php";
+                elseif($page == "register") include "pages/register.php";
+                elseif($page == "admin") {
+                    if (isset($_SESSION["is_admin"]) && $_SESSION["is_admin"] === true) include "pages/admin.php";
                 } else {
                     header("Location : /");
                     exit;
                 }
-                if($page == "account") include "pages/account.php";
-                if($page == "logout") include "logout.php";
+                elseif($page == "account") include "pages/account.php";
+                elseif($page == "logout") include "logout.php";
             ?>
         </div>
     </div>
