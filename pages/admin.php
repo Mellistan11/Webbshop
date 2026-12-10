@@ -23,7 +23,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 <form method="POST">
     <input type="text" name="name" id="nameInput" placeholder="name">
     <input type="text" name="description" id="descriptionInput" placeholder="description">
-    <input type="number" name="price" id="priceInput" placeholder="price">
+    <input type="decimal" name="price" id="priceInput" placeholder="price">
     <input type="number" name="stock" id="StockInput" placeholder="stock">
     <input type="text" name="category" id="categoryInput" placeholder="category">
     <div>
