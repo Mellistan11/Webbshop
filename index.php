@@ -29,16 +29,25 @@ session_start();
                         echo '<a href="?page=logout">Log out</a>';
                     } else echo "Welcome! please login";
                 } 
-                elseif($page == "login") include "pages/login.php";
-                elseif($page == "register") include "pages/register.php";
-                elseif($page == "admin") {
+                elseif ($page == "login") {
+                    include "pages/login.php";
+                }
+                elseif ($page == "register") {
+                    include "pages/register.php";
+                }
+                elseif ($page == "admin") {
                     if (isset($_SESSION["is_admin"]) && $_SESSION["is_admin"] === true) include "pages/admin.php";
-                } else {
+                } 
+                else {
                     header("Location : /");
                     exit;
                 }
-                elseif($page == "account") include "pages/account.php";
-                elseif($page == "logout") include "logout.php";
+                elseif ($page == "account") {
+                    include "pages/account.php";
+                }
+                elseif ($page == "logout") {
+                    include "logout.php";
+                }
             ?>
         </div>
     </div>
