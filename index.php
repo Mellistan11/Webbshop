@@ -40,7 +40,7 @@ session_start();
                         include "pages/admin.php";
                     } 
                     else {
-                        header("Location : /");
+                        header("Location : ?page=home");
                         exit;
                     }
                 } 
