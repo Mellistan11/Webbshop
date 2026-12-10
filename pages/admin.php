@@ -11,7 +11,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $raw_categories = explode(",", $_POST["category"]);
     $clean_categories = array_filter(array_map('trim', $raw_categories));
     $category = !empty($clean_categories) ? "|" . implode("|", $clean_categories) . "|" : "";
-    
+
     $active = 0;
     if (isset($_POST["is_active"]) && $_POST["is_active"] == 1) $active = 1;
 
@@ -28,7 +28,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     <input type="text" name="description" id="descriptionInput" placeholder="description">
     <input type="decimal" name="price" id="priceInput" placeholder="price">
     <input type="number" name="stock" id="StockInput" placeholder="stock">
-    <input type="text" name="category" id="categoryInput" placeholder="category">
+    <input type="text" name="category" id="categoryInput" placeholder="nocco, monster...">
     <div>
         <span>Active</span>
         <input type="checkbox" name="is_active" value="true" checked>
