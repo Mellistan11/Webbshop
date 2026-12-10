@@ -7,8 +7,11 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $description = $_POST["description"];
     $price = $_POST["price"];
     $stock = $_POST["stock"];
-    $category = $_POST["category"];
 
+    $raw_categories = explode(",", $_POST["category"]);
+    $clean_categories = array_filter(array_map('trim', $raw_categories));
+    $category = !empty($clean_categories) ? "|" . implode("|", $clean_categories) . "|" : "";
+    
     $active = 0;
     if (isset($_POST["is_active"]) && $_POST["is_active"] == 1) $active = 1;
 
