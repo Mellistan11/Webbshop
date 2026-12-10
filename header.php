@@ -37,8 +37,7 @@
                             </a>
                             <a class="headerButton" href="?page=admin">Admin</a>
                         </div>';
-            } 
-            else
+            } else
             { 
                 echo        '<div class="headerButtonContainer">
                             <a class="iconButton" href="?page=account">
