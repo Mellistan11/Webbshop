@@ -36,12 +36,14 @@ session_start();
                     include "pages/register.php";
                 }
                 elseif ($page == "admin") {
-                    if (isset($_SESSION["is_admin"]) && $_SESSION["is_admin"] === true) include "pages/admin.php";
+                    if (isset($_SESSION["is_admin"]) && $_SESSION["is_admin"] === true) {
+                        include "pages/admin.php";
+                    } 
+                    else {
+                        header("Location : /");
+                        exit;
+                    }
                 } 
-                else {
-                    header("Location : /");
-                    exit;
-                }
                 elseif ($page == "account") {
                     include "pages/account.php";
                 }
