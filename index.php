@@ -32,7 +32,12 @@ session_start();
                 
                 if($page == "login") include "pages/login.php";
                 if($page == "register") include "pages/register.php";
-                if($page == "admin") include "pages/admin.php";
+                if($page == "admin" && $_SESSION["is_admin"] == true) {
+                    include "pages/admin.php";
+                } else {
+                    header("Location : /");
+                    exit;
+                }
                 if($page == "account") include "pages/account.php";
                 if($page == "logout") include "logout.php";
             ?>
