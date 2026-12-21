@@ -58,7 +58,7 @@ function SaveThumbnail() : string {
     }
 
     $targetFile = $targetDir . basename($name);
-    $successFullMove = move_uploaded_file($tmpName, $targetFiles);
+    $successFullMove = move_uploaded_file($tmpName, $targetFile);
     if (!$successFullMove) {
         echo("Faile to save images");
         return "";
