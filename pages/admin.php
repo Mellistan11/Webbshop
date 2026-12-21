@@ -44,19 +44,19 @@ function SaveThumbnail() : string {
         return "";
     }
 
-    $check = getimagesize($tmp_name);
+    $check = getimagesize($tmpName);
     if(!$check) {
-        echo("Only images are allowed");¨
+        echo("Only images are allowed");
         return "";
     }
 
-    if ($size > 1024 1024) {
+    if ($size > 1024 * 1024) {
         echo("Image is too large");
         return "";
     }
 
     $targetFile = $targetDir . basename($name);
-    $successFullMove = move_uploaded_file($tmp_name, $targetFiles);
+    $successFullMove = move_uploaded_file($tmpName, $targetFiles);
     if (!$successFullMove) {
         echo("Faile to save images");
         return "";
