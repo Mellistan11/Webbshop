@@ -24,11 +24,12 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 <a href="?page=logout">Log out</a>
 <br>
 <form method="POST">
-    <input type="text" name="name" id="nameInput" placeholder="name">
-    <input type="text" name="description" id="descriptionInput" placeholder="description">
-    <input type="decimal" name="price" id="priceInput" placeholder="price">
-    <input type="number" name="stock" id="StockInput" placeholder="stock">
-    <input type="text" name="category" id="categoryInput" placeholder="nocco, monster...">
+    <input type="text" name="name" id="nameInput" class="adminInput" placeholder="name" required>
+    <input type="text" name="description" id="descriptionInput" class="adminInput" placeholder="description" required>
+    <input type="decimal" name="price" id="priceInput" class="adminInput" placeholder="price" required>
+    <input type="number" name="stock" id="StockInput" class="adminInput" placeholder="stock">
+    <input type="text" name="category" id="categoryInput" class="adminInput" placeholder="nocco, monster...">
+    <input type="file" name="thumbnail" id="thumbnailInput" required>
     <div>
         <span>Active</span>
         <input type="checkbox" name="is_active" value="true" checked>
