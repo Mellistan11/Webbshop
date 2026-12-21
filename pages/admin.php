@@ -2,6 +2,8 @@
 
 $conn = mysqli_connect("127.0.0.1", "melvin", "engerydrinks.se", "webbshop");
 
+SaveProductInDatabase();
+
 function SaveProductInDatabase() {
     global $conn;
 
