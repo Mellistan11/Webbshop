@@ -71,7 +71,7 @@ function SaveThumbnail() : string {
 
 <a href="?page=logout">Log out</a>
 <br>
-<form method="POST" enctype="multipart/from-data">
+<form action="admin.php" method="POST" enctype="multipart/from-data">
     <input type="text" name="name" id="nameInput" class="adminInput" placeholder="name" required>
     <input type="text" name="description" id="descriptionInput" class="adminInput" placeholder="description" required>
     <input type="decimal" name="price" id="priceInput" class="adminInput" placeholder="price" required>
