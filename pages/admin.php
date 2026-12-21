@@ -24,7 +24,7 @@ function SaveProductInDatabase() {
         if($thumbnailURL === "") return;
         if($name === "") return;
 
-        $query = "INSERT INTO products (name, description, price, stock, category, is_active, thumbnail_rul) VALUES ('$name', '$description', '$price', '$stock', '$category', '$active', '$thumbnailURL')";
+        $query = "INSERT INTO products (name, description, price, stock, category, is_active, thumbnail_url) VALUES ('$name', '$description', '$price', '$stock', '$category', '$active', '$thumbnailURL')";
         $conn->query($query);
     }
 }
